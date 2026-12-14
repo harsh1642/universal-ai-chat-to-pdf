@@ -1,0 +1,3 @@
+[
+ {"title":"A small research chat","mapping":{"root":{"parent":null,"children":["question"],"message":null},"question":{"parent":"root","children":["answer"],"message":{"author":{"role":"user"},"create_time":1710000000,"content":{"content_type":"text","parts":["Explain the energy equation and include a table."]}}},"answer":{"parent":"question","children":[],"message":{"author":{"role":"assistant"},"create_time":1710000001,"content":{"content_type":"text","parts":["Einstein's equation is $E=mc^2$.\n\n| Symbol | Meaning |\n|---|---|\n| E | Energy |\n\n```python\nprint('energy')\n```"]}}}}}
+]
